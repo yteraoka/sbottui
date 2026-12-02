@@ -1,0 +1,30 @@
+name: test
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: go test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Set up mise
+        uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
+        with:
+          # テストには go だけあればよい
+          install_args: go
+      - name: Run go vet
+        run: go vet ./...
+      - name: Run go test
+        run: go test -race -count=1 -coverprofile=coverage.out ./...
+      - name: Show coverage
+        run: go tool cover -func=coverage.out | tail -n 1
