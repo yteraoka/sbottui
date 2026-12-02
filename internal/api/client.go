@@ -9,24 +9,44 @@ import (
 	"time"
 )
 
-const baseURL = "https://api.switch-bot.com/v1.1"
+// DefaultBaseURL is the endpoint of the SwitchBot API v1.1.
+const DefaultBaseURL = "https://api.switch-bot.com/v1.1"
 
 // Client is a SwitchBot API v1.1 client.
 type Client struct {
 	token      string
 	secret     string
+	baseURL    string
 	httpClient *http.Client
 }
 
+// Option configures a Client.
+type Option func(*Client)
+
+// WithBaseURL overrides the API endpoint (mainly for tests).
+func WithBaseURL(u string) Option {
+	return func(c *Client) { c.baseURL = u }
+}
+
+// WithHTTPClient overrides the underlying HTTP client.
+func WithHTTPClient(hc *http.Client) Option {
+	return func(c *Client) { c.httpClient = hc }
+}
+
 // NewClient creates a new Client with the given token and secret.
-func NewClient(token, secret string) *Client {
-	return &Client{
-		token:  token,
-		secret: secret,
+func NewClient(token, secret string, opts ...Option) *Client {
+	c := &Client{
+		token:   token,
+		secret:  secret,
+		baseURL: DefaultBaseURL,
 		httpClient: &http.Client{
 			Timeout: 15 * time.Second,
 		},
 	}
+	for _, opt := range opts {
+		opt(c)
+	}
+	return c
 }
 
 func (c *Client) do(method, path string, body interface{}) ([]byte, error) {
@@ -39,7 +59,7 @@ func (c *Client) do(method, path string, body interface{}) ([]byte, error) {
 		reqBody = bytes.NewReader(b)
 	}
 
-	req, err := http.NewRequest(method, baseURL+path, reqBody)
+	req, err := http.NewRequest(method, c.baseURL+path, reqBody)
 	if err != nil {
 		return nil, fmt.Errorf("create request: %w", err)
 	}
