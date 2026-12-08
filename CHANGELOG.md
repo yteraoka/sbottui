@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.2.5](https://github.com/yteraoka/sbottui/compare/v0.2.4...v0.2.5) - 2026-12-08
+
+- Update module charm.land/bubbletea/v2 to v2.2.0 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/111
+- Update jdx/mise-action action to v5.4.0 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/113
+- Update jdx/mise-action action to v5.5.0 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/114
+
 ## [v0.2.4](https://github.com/yteraoka/sbottui/compare/v0.2.3...v0.2.4) - 2026-12-02
 
 - Update jdx/mise-action action to v5.2.2 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/88
