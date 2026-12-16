@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.2.6](https://github.com/yteraoka/sbottui/compare/v0.2.5...v0.2.6) - 2026-12-16
+
+- Update jdx/mise-action action to v5.6.0 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/116
+- Update dependency go to v1.27.5 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/118
+- Update module github.com/mattn/go-runewidth to v0.0.32 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/119
+- Update module charm.land/bubbletea/v2 to v2.3.0 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/120
+
 ## [v0.2.5](https://github.com/yteraoka/sbottui/compare/v0.2.4...v0.2.5) - 2026-12-13
 
 - Update module charm.land/bubbletea/v2 to v2.2.0 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/111
