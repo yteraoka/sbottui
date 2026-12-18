@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.2.7](https://github.com/yteraoka/sbottui/compare/v0.2.6...v0.2.7) - 2026-12-18
+
+- Update module github.com/mattn/go-runewidth to v0.0.33 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/121
+
 ## [v0.2.6](https://github.com/yteraoka/sbottui/compare/v0.2.5...v0.2.6) - 2026-12-16
 
 - Update jdx/mise-action action to v5.6.0 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/116
