@@ -1,5 +1,14 @@
 # Changelog
 
+## [v0.2.7](https://github.com/yteraoka/sbottui/compare/v0.2.6...v0.2.7) - 2026-12-26
+
+- Update module github.com/mattn/go-runewidth to v0.0.33 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/121
+- Update jdx/mise-action action to v5.6.1 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/123
+- Update jdx/mise-action action to v5.6.2 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/124
+- Update module charm.land/bubbletea/v2 to v2.4.1 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/125
+- Update actions/create-github-app-token action to v3.5.0 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/127
+- Update Songmu/tagpr action to v1.22.1 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/126
+
 ## [v0.2.6](https://github.com/yteraoka/sbottui/compare/v0.2.5...v0.2.6) - 2026-12-16
 
 - Update jdx/mise-action action to v5.6.0 by @renovate[bot] in https://github.com/yteraoka/sbottui/pull/116
